@@ -6,6 +6,7 @@ require("colorizer").setup({
 			css_fn = true, -- preset: enables rgb, hsl, oklch
 			names = {
 				enable = false, -- enable named colors (e.g. "Blue")
+				-- enable = true, -- enable named colors (e.g. "Blue")
 			},
 			hex = {
 				default = true, -- default value for unset format keys (see above)
