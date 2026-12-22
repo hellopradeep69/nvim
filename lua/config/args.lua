@@ -22,10 +22,12 @@ map("n", "<C-k>", function()
 	-- vim.cmd("args")
 end)
 
-map("n", "<C-l>", function()
-	vim.cmd("silent! 4argument")
-	-- vim.cmd("args")
-end)
+if vim.fn.argc() >= 4 then
+	map("n", "<C-l>", function()
+		vim.cmd("silent! 4argument")
+		-- vim.cmd("args")
+	end)
+end
 
 map("n", "<leader>a", function()
 	local buf = vim.api.nvim_create_buf(false, true)
